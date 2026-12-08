@@ -1,20 +1,20 @@
-# Tutorial: Autogen
+# Tutorial: Simulink Code Generation
 
-- **Goal:** Generate Autogen code based on Simulink model.
+- **Goal:** Generate C code based on Simulink model.
 - **Complexity:** 3 / 5
 - **Estimated Time:** 40 min
 
 This tutorial goes over:
 
 - Organization of your repository to store code generated from Simulink
-- Creation of a Simulink simulation model to generate C code
+- Creation of a Simulink simulation model to generate C code ("autogen")
 - Control implementation using the AMDC hardware
 
 ## Tutorial Requirements
 
 1. Working AMDC hardware
 2. Completion of the ["Voltage Source Inverter" tutorial](../vsi/index.md)
-3. Read ["Firmware Development Using Simulink Code Generation" article](../../control-with-amdc/autogen/index.md) to understand an overview of Autogen  
+3. Read ["Firmware Development Using Simulink Code Generation" article](../../control-with-amdc/autogen/index.md) for an overview of the code generation approach  
 
 ## File Organization
 
@@ -44,7 +44,7 @@ Additional toolboxes may be required depending on the specific control design.
 
 ## Create a Simulink Model
 
-The next step is to create a Simulink model that can be used to generate C code. In this example, you will replace the C code in the VSI app developed in the ["Voltage Source Inverter" tutorial](../vsi/index.md) with Autogen code to calculate the duty ratios.
+The next step is to create a Simulink model that can be used to generate C code. In this example, you will replace the C code in the VSI app developed in the ["Voltage Source Inverter" tutorial](../vsi/index.md) with C code Simulink generates to calculate the duty ratios.
 
 1. In `control/vsi` folder, create a new MATLAB file named `setup.m`.
 2. In `setup.m`, copy-paste the following MATLAB code:
