@@ -29,7 +29,7 @@ research-repo/
 │           └── controller/      <= [Existing] Your private user app
 │               └── autogen/     <= [New] Create this folder
 └── modeling/
-    └── simulink/
+    └── control/
         └── vsi/                 <= [New] Create this folder
 ```
 
@@ -46,7 +46,7 @@ Additional toolboxes may be required depending on the specific control design.
 
 The next step is to create a Simulink model that can be used to generate C code. In this example, you will replace the C code in the VSI app developed in the ["Voltage Source Inverter" tutorial](../vsi/index.md) with Autogen code to calculate the duty ratios.
 
-1. In `simulink/vsi` folder, create a new MATLAB file named `setup.m`.
+1. In `control/vsi` folder, create a new MATLAB file named `setup.m`.
 2. In `setup.m`, copy-paste the following MATLAB code:
 
 ```MATLAB
@@ -158,7 +158,6 @@ If your C build fails with a missing `solver_zc.h` error (which can happen even 
 
 ```matlab
 copyfile(fullfile(matlabroot, 'simulink', 'include', 'solver_zc.h'), dst_dir);
-```
 ```
 
 ## Integration with AMDC
